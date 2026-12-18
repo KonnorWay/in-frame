@@ -15,11 +15,12 @@
 Откройте корень проекта в Android Studio. Используйте JDK 17, Android SDK Platform 35 и Build Tools 35.0.1. Для первого запуска Gradle понадобится интернет. Выберите модуль `app` и устройство с Android 7.0 (API 24) или новее.
 
 ```sh
+chmod +x gradlew
 ./gradlew assembleDebug testDebugUnitTest
 ./gradlew connectedDebugAndroidTest
 ```
 
-В Windows вместо `./gradlew` используйте `.\gradlew.bat`. Вторая команда требует подключённого эмулятора или телефона. Файл установки появится в `app/build/outputs/apk/debug/app-debug.apk`.
+В Windows пропустите строку с `chmod`, вместо `./gradlew` используйте `.\gradlew.bat`. Вторая команда требует подключённого эмулятора или телефона. Файл установки появится в `app/build/outputs/apk/debug/app-debug.apk`.
 
 ## Карта заданий
 
